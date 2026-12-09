@@ -1,0 +1,741 @@
+{
+  "checked_count": 10,
+  "clay_proof": 0,
+  "disassembler": "nvdisasm",
+  "qpu": false,
+  "reports": [
+    {
+      "abi_checked_kernels": [
+        "fon11_warp_dfs_kernel_v5_2_m3",
+        "fon11_warp_dfs_kernel_v5_2_fast",
+        "audit_fonollosa_m3_omega4_sm86_kernel"
+      ],
+      "cubin": "fon11_warp_dfs_kernel_v5_2_2048.cubin",
+      "disassembler": "nvdisasm",
+      "forbidden_hits": [],
+      "kernels": {
+        "audit_fonollosa_m3_omega4_sm86_kernel": {
+          "frame_bytes": 0,
+          "global_nvinfo_stack_entries": 18,
+          "min_stack_bytes": 0,
+          "num_params": 5,
+          "param_offsets": [
+            0,
+            16,
+            24,
+            32,
+            40
+          ],
+          "param_sizes": [
+            16,
+            8,
+            4,
+            8,
+            4
+          ]
+        },
+        "fon11_warp_dfs_kernel_v5_2_fast": {
+          "frame_bytes": 0,
+          "global_nvinfo_stack_entries": 18,
+          "min_stack_bytes": 0,
+          "num_params": 19,
+          "param_offsets": [
+            0,
+            8,
+            16,
+            20,
+            24,
+            28,
+            32,
+            36,
+            40,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            112,
+            120,
+            128
+          ],
+          "param_sizes": [
+            8,
+            8,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            16,
+            4,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            4,
+            8
+          ]
+        },
+        "fon11_warp_dfs_kernel_v5_2_m3": {
+          "frame_bytes": 0,
+          "global_nvinfo_stack_entries": 18,
+          "min_stack_bytes": 0,
+          "num_params": 19,
+          "param_offsets": [
+            0,
+            8,
+            16,
+            20,
+            24,
+            28,
+            32,
+            36,
+            40,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            112,
+            120,
+            128
+          ],
+          "param_sizes": [
+            8,
+            8,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            16,
+            4,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            4,
+            8
+          ]
+        }
+      },
+      "resources": {
+        "audit_fonollosa_m3_omega4_sm86_kernel": {
+          "LOCAL": 0,
+          "REG": 40,
+          "SHARED": 0,
+          "STACK": 0
+        },
+        "fon11_warp_dfs_kernel_v5_2_fast": {
+          "LOCAL": 0,
+          "REG": 80,
+          "SHARED": 23456,
+          "STACK": 0
+        },
+        "fon11_warp_dfs_kernel_v5_2_m3": {
+          "LOCAL": 0,
+          "REG": 96,
+          "SHARED": 32912,
+          "STACK": 0
+        }
+      },
+      "sass_checked": true,
+      "sha256": "6383a9605f9be4cc34a848181bedc850ebb596c57c4a44300a000476c5b7fb16",
+      "size_bytes": 1058936
+    },
+    {
+      "abi_checked_kernels": [
+        "relay_bp_s_active_11584_sm86_kernel"
+      ],
+      "cubin": "relay_bp_s_active_11584_sm86.cubin",
+      "disassembler": "nvdisasm",
+      "forbidden_hits": [],
+      "kernels": {
+        "relay_bp_s_active_11584_sm86_kernel": {
+          "frame_bytes": 0,
+          "global_nvinfo_stack_entries": 5,
+          "min_stack_bytes": 0,
+          "num_params": 17,
+          "param_offsets": [
+            0,
+            4,
+            8,
+            12,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            112
+          ],
+          "param_sizes": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ]
+        }
+      },
+      "resources": {
+        "relay_bp_s_active_11584_sm86_kernel": {
+          "LOCAL": 0,
+          "REG": 46,
+          "SHARED": 0,
+          "STACK": 0
+        }
+      },
+      "sass_checked": true,
+      "sha256": "9929309bae2cebaf3131b50d9f8ca5a6d22161036fa72f57e31ace540ace73ba",
+      "size_bytes": 68464
+    },
+    {
+      "abi_checked_kernels": [
+        "extract_unsat_clusters_64_v5_11584_u64log_kernel"
+      ],
+      "cubin": "extract_unsat_clusters_64_v5_11584_u64log.cubin",
+      "disassembler": "nvdisasm",
+      "forbidden_hits": [],
+      "kernels": {
+        "extract_unsat_clusters_64_v5_11584_u64log_kernel": {
+          "frame_bytes": 0,
+          "global_nvinfo_stack_entries": 3,
+          "min_stack_bytes": 0,
+          "num_params": 18,
+          "param_offsets": [
+            0,
+            8,
+            12,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            112,
+            120,
+            128
+          ],
+          "param_sizes": [
+            8,
+            4,
+            4,
+            4,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            4,
+            8,
+            4
+          ]
+        }
+      },
+      "resources": {
+        "extract_unsat_clusters_64_v5_11584_u64log_kernel": {
+          "LOCAL": 0,
+          "REG": 59,
+          "SHARED": 25360,
+          "STACK": 0
+        }
+      },
+      "sass_checked": true,
+      "sha256": "556f1784cbdc9953894a8fe4564f7a31188fb1d39946a9dafa82a2b498b78c11",
+      "size_bytes": 69032
+    },
+    {
+      "abi_checked_kernels": [
+        "warp_lsd_osd2_64det_coset_v4_u64log_kernel"
+      ],
+      "cubin": "warp_lsd_osd2_64det_coset_v4_u64log.cubin",
+      "disassembler": "nvdisasm",
+      "forbidden_hits": [],
+      "kernels": {
+        "warp_lsd_osd2_64det_coset_v4_u64log_kernel": {
+          "frame_bytes": 0,
+          "global_nvinfo_stack_entries": 6,
+          "min_stack_bytes": 0,
+          "num_params": 5,
+          "param_offsets": [
+            0,
+            8,
+            16,
+            24,
+            32
+          ],
+          "param_sizes": [
+            8,
+            4,
+            8,
+            8,
+            8
+          ]
+        }
+      },
+      "resources": {
+        "warp_lsd_osd2_64det_coset_v4_u64log_kernel": {
+          "LOCAL": 0,
+          "REG": 56,
+          "SHARED": 44960,
+          "STACK": 0
+        }
+      },
+      "sass_checked": true,
+      "sha256": "5287b52a082011320609e97f4c33e4126eced57e2ca6383cfec9d76ec0fa9bc4",
+      "size_bytes": 137520
+    },
+    {
+      "abi_checked_kernels": [
+        "peel_open32_lyapunov_11584_u64log_sm86_kernel"
+      ],
+      "cubin": "peel_open32_lyapunov_11584_u64log_sm86.cubin",
+      "disassembler": "nvdisasm",
+      "forbidden_hits": [],
+      "kernels": {
+        "peel_open32_lyapunov_11584_u64log_sm86_kernel": {
+          "frame_bytes": 0,
+          "global_nvinfo_stack_entries": 2,
+          "min_stack_bytes": 0,
+          "num_params": 15,
+          "param_offsets": [
+            0,
+            4,
+            8,
+            12,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96
+          ],
+          "param_sizes": [
+            4,
+            4,
+            4,
+            4,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ]
+        }
+      },
+      "resources": {
+        "peel_open32_lyapunov_11584_u64log_sm86_kernel": {
+          "LOCAL": 0,
+          "REG": 48,
+          "SHARED": 26228,
+          "STACK": 0
+        }
+      },
+      "sass_checked": true,
+      "sha256": "4d9e43934b687bb3be336e55b4ce24d946fce431dad0b81e838b96f4bf5d4f12",
+      "size_bytes": 47600
+    },
+    {
+      "abi_checked_kernels": [
+        "extract_unsat_clusters_128_v5_11584_u64log_kernel"
+      ],
+      "cubin": "extract_unsat_clusters_128_v5_11584_u64log.cubin",
+      "disassembler": "nvdisasm",
+      "forbidden_hits": [],
+      "kernels": {
+        "extract_unsat_clusters_128_v5_11584_u64log_kernel": {
+          "frame_bytes": 0,
+          "global_nvinfo_stack_entries": 2,
+          "min_stack_bytes": 0,
+          "num_params": 18,
+          "param_offsets": [
+            0,
+            8,
+            12,
+            16,
+            20,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            112,
+            120
+          ],
+          "param_sizes": [
+            8,
+            4,
+            4,
+            4,
+            4,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            4,
+            8,
+            4
+          ]
+        }
+      },
+      "resources": {
+        "extract_unsat_clusters_128_v5_11584_u64log_kernel": {
+          "LOCAL": 0,
+          "REG": 30,
+          "SHARED": 26512,
+          "STACK": 0
+        }
+      },
+      "sass_checked": true,
+      "sha256": "e3924a417e2f29842a394ba90c6e922bfb5a9801f5caea92a31de351a23b15f5",
+      "size_bytes": 55280
+    },
+    {
+      "abi_checked_kernels": [
+        "warp_lsd_osd2_128det_coset_v3_u64log_kernel"
+      ],
+      "cubin": "warp_lsd_osd2_128det_coset_v3_u64log.cubin",
+      "disassembler": "nvdisasm",
+      "forbidden_hits": [],
+      "kernels": {
+        "warp_lsd_osd2_128det_coset_v3_u64log_kernel": {
+          "frame_bytes": 0,
+          "global_nvinfo_stack_entries": 6,
+          "min_stack_bytes": 0,
+          "num_params": 5,
+          "param_offsets": [
+            0,
+            8,
+            16,
+            24,
+            32
+          ],
+          "param_sizes": [
+            8,
+            4,
+            8,
+            8,
+            8
+          ]
+        }
+      },
+      "resources": {
+        "warp_lsd_osd2_128det_coset_v3_u64log_kernel": {
+          "LOCAL": 0,
+          "REG": 54,
+          "SHARED": 45904,
+          "STACK": 0
+        }
+      },
+      "sass_checked": true,
+      "sha256": "99454f456dbe28d7712d292d8d0fdc478d3e57ec85e51469d9f5068028b617b0",
+      "size_bytes": 101744
+    },
+    {
+      "abi_checked_kernels": [
+        "apply_cluster_corrections_atomic_128_kernel",
+        "apply_cluster_corrections_atomic_64_kernel"
+      ],
+      "cubin": "apply_cluster_corrections_atomic_v3_u64log.cubin",
+      "disassembler": "nvdisasm",
+      "forbidden_hits": [],
+      "kernels": {
+        "apply_cluster_corrections_atomic_128_kernel": {
+          "frame_bytes": 0,
+          "global_nvinfo_stack_entries": 4,
+          "min_stack_bytes": 0,
+          "num_params": 6,
+          "param_offsets": [
+            0,
+            8,
+            16,
+            24,
+            28,
+            32
+          ],
+          "param_sizes": [
+            8,
+            8,
+            8,
+            4,
+            4,
+            8
+          ]
+        },
+        "apply_cluster_corrections_atomic_64_kernel": {
+          "frame_bytes": 0,
+          "global_nvinfo_stack_entries": 4,
+          "min_stack_bytes": 0,
+          "num_params": 6,
+          "param_offsets": [
+            0,
+            8,
+            16,
+            24,
+            28,
+            32
+          ],
+          "param_sizes": [
+            8,
+            8,
+            8,
+            4,
+            4,
+            8
+          ]
+        }
+      },
+      "resources": {
+        "apply_cluster_corrections_atomic_128_kernel": {
+          "LOCAL": 0,
+          "REG": 20,
+          "SHARED": 0,
+          "STACK": 0
+        },
+        "apply_cluster_corrections_atomic_64_kernel": {
+          "LOCAL": 0,
+          "REG": 22,
+          "SHARED": 0,
+          "STACK": 0
+        }
+      },
+      "sass_checked": true,
+      "sha256": "76f39be04251f5a5a3f0b480546c20fb95dd7ef58afba5cb504dbe5174889e62",
+      "size_bytes": 13352
+    },
+    {
+      "abi_checked_kernels": [
+        "starlight_modmul_involution_inplace_sm86_kernel",
+        "starlight_modmul_scatter_commit_sm86_kernel",
+        "starlight_modmul_gather_sm86_kernel"
+      ],
+      "cubin": "starlight_modmul_perm_sm86.cubin",
+      "disassembler": "nvdisasm",
+      "forbidden_hits": [],
+      "kernels": {
+        "starlight_modmul_gather_sm86_kernel": {
+          "frame_bytes": 0,
+          "global_nvinfo_stack_entries": 6,
+          "min_stack_bytes": 0,
+          "num_params": 6,
+          "param_offsets": [
+            0,
+            8,
+            16,
+            20,
+            24,
+            32
+          ],
+          "param_sizes": [
+            8,
+            8,
+            4,
+            4,
+            8,
+            4
+          ]
+        },
+        "starlight_modmul_involution_inplace_sm86_kernel": {
+          "frame_bytes": 0,
+          "global_nvinfo_stack_entries": 6,
+          "min_stack_bytes": 0,
+          "num_params": 4,
+          "param_offsets": [
+            0,
+            8,
+            12,
+            16
+          ],
+          "param_sizes": [
+            8,
+            4,
+            4,
+            4
+          ]
+        },
+        "starlight_modmul_scatter_commit_sm86_kernel": {
+          "frame_bytes": 0,
+          "global_nvinfo_stack_entries": 6,
+          "min_stack_bytes": 0,
+          "num_params": 4,
+          "param_offsets": [
+            0,
+            8,
+            16,
+            20
+          ],
+          "param_sizes": [
+            8,
+            8,
+            4,
+            4
+          ]
+        }
+      },
+      "resources": {
+        "starlight_modmul_gather_sm86_kernel": {
+          "LOCAL": 0,
+          "REG": 16,
+          "SHARED": 0,
+          "STACK": 0
+        },
+        "starlight_modmul_involution_inplace_sm86_kernel": {
+          "LOCAL": 0,
+          "REG": 31,
+          "SHARED": 0,
+          "STACK": 0
+        },
+        "starlight_modmul_scatter_commit_sm86_kernel": {
+          "LOCAL": 0,
+          "REG": 16,
+          "SHARED": 0,
+          "STACK": 0
+        }
+      },
+      "sass_checked": true,
+      "sha256": "b51d8da4b76692ff0271d09935bcbcd3d53038cba8037b290658567ff4794e89",
+      "size_bytes": 35880
+    },
+    {
+      "abi_checked_kernels": [
+        "starlight_gn_qpe_collapse_reset_sm86_kernel",
+        "starlight_gn_qpe_rz_hadamard_prob1_sm86_kernel"
+      ],
+      "cubin": "starlight_gn_qpe_step_sm86.cubin",
+      "disassembler": "nvdisasm",
+      "forbidden_hits": [],
+      "kernels": {
+        "starlight_gn_qpe_collapse_reset_sm86_kernel": {
+          "frame_bytes": 0,
+          "global_nvinfo_stack_entries": 4,
+          "min_stack_bytes": 0,
+          "num_params": 6,
+          "param_offsets": [
+            0,
+            8,
+            16,
+            20,
+            24,
+            32
+          ],
+          "param_sizes": [
+            8,
+            8,
+            4,
+            4,
+            4,
+            8
+          ]
+        },
+        "starlight_gn_qpe_rz_hadamard_prob1_sm86_kernel": {
+          "frame_bytes": 0,
+          "global_nvinfo_stack_entries": 4,
+          "min_stack_bytes": 0,
+          "num_params": 7,
+          "param_offsets": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48
+          ],
+          "param_sizes": [
+            8,
+            8,
+            4,
+            8,
+            8,
+            8,
+            8
+          ]
+        }
+      },
+      "resources": {
+        "starlight_gn_qpe_collapse_reset_sm86_kernel": {
+          "LOCAL": 0,
+          "REG": 18,
+          "SHARED": 0,
+          "STACK": 0
+        },
+        "starlight_gn_qpe_rz_hadamard_prob1_sm86_kernel": {
+          "LOCAL": 0,
+          "REG": 46,
+          "SHARED": 256,
+          "STACK": 0
+        }
+      },
+      "sass_checked": true,
+      "sha256": "ba3cec393f776ff307ac0f40ea969e1f43c8d8cb3d55b5642c2da689c81c93a3",
+      "size_bytes": 59552
+    }
+  ],
+  "status": "CUBIN_PREFLIGHT_PASS"
+}
