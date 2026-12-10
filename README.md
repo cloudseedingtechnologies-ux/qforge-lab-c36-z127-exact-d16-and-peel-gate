@@ -10,6 +10,8 @@
 
 ---
 
+> **Update (2026-12-10).** Both candidates are now certified to `d >= 18` (`d_X, d_Z >= 18`; upper bound `<= 64`) by a C++ certifier using Lean #50 and #55. cand1 was independently rerun with identical counts, and planted weight-16 controls were caught. This is a program certificate, not a formal proof. See [qforge-lab-w36-rlayer-1155-and-z127-exact-d18](https://github.com/cloudseedingtechnologies-ux/qforge-lab-w36-rlayer-1155-and-z127-exact-d18).
+
 ## 1. Live CPU-Verified `EXACT d >= 16` on `Z127_w8_k56_5x3_{cand1, cand3}` (`exact_d16_cert/`)
 
 Both asymmetric `5×3` Mersenne-Simplex `2BGA` codes over $G = \mathbb{Z}_{127} \rtimes_2 \mathbb{Z}_7$ (`n = 1,778`, `k = 56`, `c4 = (0, 0)`, `|Aut_trans| = 127` exact sheet-translation symmetry, heuristic upper bound `UPPER_BOUND_ref <= 64`, `kd^2/n <= 129.01`) are exhaustively certified to **`EXACT d_Z >= 16` and `EXACT d_X >= 16` (`EXACT d >= 16`)** with zero external SAT/DRAT dependencies:
